@@ -9,4 +9,6 @@
 
 <img width="369" height="427" alt="selected" src="https://github.com/user-attachments/assets/f62a090b-5de7-4644-be30-d059360ccd2d" />
 <img width="297" height="350" alt="preview" src="https://github.com/user-attachments/assets/6ee668fb-8553-48ef-89a6-607f9f28ea89" />
+<img width="826" height="894" alt="puzzle" src="https://github.com/user-attachments/assets/f230202d-b988-4b54-93fa-7b8909dc9818" />
+
 <img width="826" height="894" alt="solution" src="https://github.com/user-attachments/assets/ec2f21c0-4413-447d-8ef7-b634be23b539" />
